@@ -1,5 +1,13 @@
-iValue1 = 44 
-iValue2 = 676
-iResult = 0
-iResult = iValue1 + iValue2
-print("Addition is : ",iResult)
+
+
+
+iNo = 0
+def Display(iValue):
+    for i in range (0,iNo):
+        print("Laber Pain...")
+
+print("Enter the Frequency : ")
+iNo = int(input())
+
+Display(iNo)
+
