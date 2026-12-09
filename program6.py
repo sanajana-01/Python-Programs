@@ -1,17 +1,25 @@
-iNo1 = 0
-iNo2 = 0 
-iAns = 0
+def DisplayChar(ch):
+    if ch >= 'a' and ch <= 'z':
+        ch = (chr(ord(ch) - 32))
+        print(ch)
+    else:
+        ch = (chr(ord(ch) + 32))
+        print(ch)
 
-print ("Enter the first value : ")
-iNo1 = int(input())
+ch = '\0'
+print("Enter the charater :")
+ch = input()
 
-print("Enter the second value : ")
-iNo2 = int(input())
+# print("Enter the string :")
+# ch1 = input()
 
+# print("Enter the float :")
+# ch2 = float(input())
 
-def Addition(iNo1,iNo2):
-    iAns = iNo1 + iNo2
-    return iAns
+# print("Enter the double :")
+# ch3 = float(input())
 
-iAns = Addition(iNo1, iNo2)
-print("addition is : ", iAns ,end="")
+# print("Enter the boolean :")
+# ch3 = bool(input())
+
+DisplayChar(ch)

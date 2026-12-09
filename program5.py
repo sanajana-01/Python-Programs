@@ -1,13 +1,7 @@
-iNo1 = 0
-iNo2 = 0 
-iAns = 0
+def printEven(iNo):
+    for iCnt in range (1,iNo * 2 + 1):
+        if (iCnt % 2 ==0):
+            print(iCnt)
 
-iNo1 = int(input("Enter the first value : \n"))
-iNo2 = int(input("Enter the second value : \n"))
-
-def Addition(iNo1,iNo2):
-    iAns = iNo1 + iNo2
-    return iAns
-
-iAns = Addition(iNo1, iNo2)
-print("addition is : ", iAns)
+iNo = int(input("Enter the number : "))
+printEven(iNo)
